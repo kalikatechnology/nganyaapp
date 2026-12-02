@@ -1,0 +1,6 @@
+{
+  "name": "Rada — Live Nganya Tracker",
+  "description": "Real-time Nairobi nganya tracker with live route map, stage ETAs, favourite arrival alerts, crew GPS sharing, and admin fleet management.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
